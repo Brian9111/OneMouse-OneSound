@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Assets/icon.png" width="96" alt="OneMouse OneSound Logo" />
+  <img src="icon.png" width="96" alt="OneMouse OneSound Logo" />
 </p>
 
 <h1 align="center">OneMouse OneSound</h1>
